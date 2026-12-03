@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:45+00:00",
+  "updatedAt": "2026-12-03T10:00+00:00",
   "routes": [
     {
       "id": "group-2026-06-24",
@@ -240,7 +240,7 @@
       "name": "Self-guided",
       "type": "self",
       "date": null,
-      "count": 228,
+      "count": 230,
       "target": 300,
       "cohort": "NCPCN-LTC-SELF-140726",
       "historyStartsAtZero": true,
@@ -320,6 +320,10 @@
         {
           "date": "2026-11-26",
           "count": 228
+        },
+        {
+          "date": "2026-12-03",
+          "count": 230
         }
       ]
     }
