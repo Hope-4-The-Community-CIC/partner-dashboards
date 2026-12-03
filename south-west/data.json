@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:45+00:00",
+  "updatedAt": "2026-12-03T10:49+00:00",
   "routes": [
     {
       "id": "group-long-covid-2022-06-01",
@@ -964,7 +964,7 @@
       "programme": "NHS SW LTC",
       "type": "group",
       "date": "2027-01-20",
-      "count": 9,
+      "count": 11,
       "target": 80,
       "source": "SV_eWCBJOdFISxfqrc",
       "history": [
@@ -983,6 +983,10 @@
         {
           "date": "2026-11-26",
           "count": 8
+        },
+        {
+          "date": "2026-12-03",
+          "count": 11
         }
       ]
     },
@@ -1027,6 +1031,10 @@
         {
           "date": "2026-11-26",
           "count": 2
+        },
+        {
+          "date": "2026-12-03",
+          "count": 2
         }
       ]
     },
@@ -1050,6 +1058,10 @@
         },
         {
           "date": "2026-11-26",
+          "count": 7
+        },
+        {
+          "date": "2026-12-03",
           "count": 7
         }
       ]

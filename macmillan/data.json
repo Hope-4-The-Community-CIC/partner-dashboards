@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:45+00:00",
+  "updatedAt": "2026-12-03T10:49+00:00",
   "routes": [
     {
       "id": "self-guided-macmillan",
@@ -179,6 +179,24 @@
         {
           "date": "2026-11-26",
           "count": 101
+        },
+        {
+          "date": "2026-12-03",
+          "count": 101
+        }
+      ]
+    },
+    {
+      "id": "group-2027-02-01",
+      "name": "01/02/2027",
+      "type": "group",
+      "date": "2027-02-01",
+      "count": 0,
+      "target": 100,
+      "history": [
+        {
+          "date": "2026-12-03",
+          "count": 0
         }
       ]
     }
