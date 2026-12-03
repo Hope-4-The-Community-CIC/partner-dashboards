@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:30+00:00",
+  "updatedAt": "2026-12-03T09:45+00:00",
   "routes": [
     {
       "id": "group-long-covid-2022-06-01",
@@ -844,10 +844,14 @@
       "programme": "NHS SW LTC",
       "type": "self",
       "date": null,
-      "count": 700,
+      "count": 0,
       "target": 3000,
       "cohort": "NHS SW-LTC-SELF-120824",
       "history": [
+        {
+          "date": "1899-12-30",
+          "count": 0
+        },
         {
           "date": "2026-09-03",
           "count": 610
