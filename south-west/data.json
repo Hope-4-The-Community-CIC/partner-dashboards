@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:15+00:00",
+  "updatedAt": "2026-12-04T07:17+00:00",
   "routes": [
     {
       "id": "group-long-covid-2022-06-01",
@@ -1044,7 +1044,7 @@
       "programme": "Long Covid",
       "type": "group",
       "date": "2027-01-27",
-      "count": 7,
+      "count": 9,
       "target": 100,
       "source": "SV_aYmbmFzuzRtIh9A",
       "history": [
