@@ -776,7 +776,7 @@
       "programme": "Hope Move",
       "type": "self",
       "date": null,
-      "count": 0,
+      "count": 377,
       "target": 1000,
       "cohort": "MSKMOVE-SELF-081125",
       "history": [
@@ -839,6 +839,10 @@
         {
           "date": "2026-12-03",
           "count": 369
+        },
+        {
+          "date": "2026-12-10",
+          "count": 377
         }
       ]
     },
