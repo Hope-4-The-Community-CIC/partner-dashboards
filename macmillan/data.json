@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T10:30+00:00",
+  "updatedAt": "2026-12-10T10:45+00:00",
   "routes": [
     {
       "id": "self-guided-macmillan",
       "name": "Self-guided",
       "type": "self",
       "date": null,
-      "count": 741,
+      "count": -823,
       "target": 5000,
       "cohort": "MACMILLAN-SELF-210824",
       "history": [
@@ -77,6 +77,10 @@
         {
           "date": "2026-12-03",
           "count": 741
+        },
+        {
+          "date": "2026-12-10",
+          "count": -823
         }
       ]
     },
