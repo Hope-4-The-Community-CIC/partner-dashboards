@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:30+00:00",
+  "updatedAt": "2026-12-19T00:45+00:00",
   "routes": [
     {
       "id": "group-long-covid-2022-06-01",
@@ -776,7 +776,7 @@
       "programme": "Hope Move",
       "type": "self",
       "date": null,
-      "count": 377,
+      "count": 386,
       "target": 1000,
       "cohort": "MSKMOVE-SELF-081125",
       "history": [
@@ -843,6 +843,10 @@
         {
           "date": "2026-12-10",
           "count": 377
+        },
+        {
+          "date": "2026-12-18",
+          "count": 386
         }
       ]
     },
