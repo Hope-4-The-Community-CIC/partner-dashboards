@@ -980,7 +980,7 @@
       "programme": "NHS SW LTC",
       "type": "group",
       "date": "2027-01-20",
-      "count": 13,
+      "count": 14,
       "target": 80,
       "source": "SV_eWCBJOdFISxfqrc",
       "history": [
@@ -1014,7 +1014,7 @@
         },
         {
           "date": "2026-12-24",
-          "count": 13
+          "count": 14
         }
       ]
     },
